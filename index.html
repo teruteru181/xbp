@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="jp">
 <head>
     <meta charset="UTF-8">
@@ -23,5 +23,34 @@
         <br>
 
 
+
+    <button class="help-chat-launcher" id="chat-launcher" type="button" aria-expanded="false" aria-controls="help-chat-panel">相談する</button>
+    <section class="help-chat" id="help-chat-panel" aria-labelledby="help-chat-title" hidden>
+        <div class="help-chat__heading">
+            <span class="help-chat__eyebrow">SITE GUIDE</span>
+            <button class="help-chat__close" id="chat-close" type="button" aria-label="チャットを閉じる">×</button>
+            <h2 id="help-chat-title">サイトの使い方を相談</h2>
+            <p>知りたいことを選ぶか、下の欄に入力してください。</p>
+        </div>
+        <div class="help-chat__window">
+            <div class="help-chat__messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions text">
+                <p class="chat-message chat-message--bot">こんにちは。サイトの見方や作品ページの探し方を案内します。どんなことで困っていますか？</p>
+            </div>
+            <div class="help-chat__suggestions" aria-label="相談例">
+                <button type="button" class="chat-suggestion">作品ページを見たい</button>
+                <button type="button" class="chat-suggestion">デジタルファブって？</button>
+                <button type="button" class="chat-suggestion">スマホで見づらい</button>
+            </div>
+            <form class="help-chat__form" id="chat-form">
+                <label class="visually-hidden" for="chat-input">相談内容</label>
+                <input id="chat-input" name="message" type="text" maxlength="300" placeholder="例：作品ページはどこ？" autocomplete="off" required>
+                <button type="submit">送信</button>
+            </form>
+            <p class="help-chat__note">このチャットはサイト内の案内を行う簡易プログラムです。</p>
+        </div>
+    </section>
+    <script src="./js/chat.js" defer></script>
 </body>
 </html>
+
+

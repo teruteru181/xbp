@@ -1,41 +1,51 @@
-</head>
-<body>
-    <h1>路上観察</h1><br>
-    <!-- 塊ごとにdivタグで区切るようにしましょう。 -->
-    <div>
-         <!-- ①↓に文字を書いてみよう -->
-
-         <!-- ②↓に画像（imagesフォルダにあるtest.png）を挿入してみよう -->
-
-         <!-- ③↓に箇条書きをしてみよう -->
-
-         <!-- ④↓に外部リンクを作ってみよう -->
-          <ol>撮影場所 白楽駅周辺</ol>
-          <ol>撮影日 2026年10月19日</ol><br>
-          <h2>看板、サイン</h2><br>
-          <img src="../images/rozyou1.png" width="30%">
-          <ol>異文化の影響を受けた看板
-            よく見る中華系の看板で、文字が光っているの初めて見た。
-            柱まで模様があったのは細かいと思った。
-          </ol>
-          <img src="../images/IMG_路上観察２.jpg" width="30%">
-          <ol>店の象徴になるようなオブジェクトが付いた看板
-            ちょうちんと朝顔に何の関係があるのかはわからなかったが、客商売には有効そうな印象に残る看板だと思った。
-          </ol>
-          <img src="../images/IMG_路上観察３.jpg" width="30%">
-          <ol>店の看板商品をロゴ化した看板
-            焼き鳥をメインで展開していたから、鶏モチーフのロゴを看板にしたのかなと思った。和の雰囲気も感じられ、ありきたりなようでおしゃれだと思った。
-          </ol>
-
-
-    </div><!DOCTYPE html>
-<html lang="jp">
-<head><link rel="stylesheet" href="./css/style.css">
-    <!-- ⑥↓タイトルを変えてみよう -->
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>XBP演習 第2回</title>
-    <!-- ⑤スタイルシートの設定をしよう -->
-    <!-- h1.htmlからある行をコピペしてくればOK -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="observation-page">
+    <main class="observation-main">
+        <header class="observation-header">
+            <p class="observation-kicker">STREET OBSERVATION</p>
+            <h1>路上観察</h1>
+            <dl class="observation-meta">
+                <div><dt>撮影場所</dt><dd>白楽駅周辺</dd></div>
+                <div><dt>撮影日</dt><dd>2026年10月19日</dd></div>
+            </dl>
+        </header>
 
-
+        <section class="observation-section" aria-labelledby="signs-title">
+            <div class="observation-section__heading">
+                <span>01</span>
+                <h2 id="signs-title">看板、サイン</h2>
+            </div>
+            <div class="observation-grid">
+                <article class="observation-card">
+                    <img src="../images/rozyou1.png" alt="中華風の模様が描かれた、光る看板" loading="lazy">
+                    <div class="observation-card__body">
+                        <h3>異文化の影響を受けた看板</h3>
+                        <p>よく見る中華系の看板で、文字が光っているの初めて見た。柱まで模様があったのは細かいと思った。</p>
+                    </div>
+                </article>
+                <article class="observation-card">
+                    <img src="../images/IMG_路上観察２.jpg" alt="ちょうちんと朝顔のオブジェクトが付いた看板" loading="lazy">
+                    <div class="observation-card__body">
+                        <h3>店の象徴になるようなオブジェクトが付いた看板</h3>
+                        <p>ちょうちんと朝顔に何の関係があるのかはわからなかったが、客商売には有効そうな印象に残る看板だと思った。</p>
+                    </div>
+                </article>
+                <article class="observation-card">
+                    <img src="../images/IMG_路上観察３.jpg" alt="焼き鳥をモチーフにした店のロゴ看板" loading="lazy">
+                    <div class="observation-card__body">
+                        <h3>店の看板商品をロゴ化した看板</h3>
+                        <p>焼き鳥をメインで展開していたから、鶏モチーフのロゴを看板にしたのかなと思った。和の雰囲気も感じられ、ありきたりなようでおしゃれだと思った。</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
